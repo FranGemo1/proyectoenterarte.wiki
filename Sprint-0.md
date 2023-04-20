@@ -6,7 +6,7 @@ En la reunión se procedió a dividir las tareas a realizar dentro del sprint 0 
 
 ## Weekly Scrum 19/04/2023 20:00-22:00
 
-En la reunión se pusieron en común los avances realizados por cada uno de los miembros en el marco del sprint 1. La reunión consistió en:
+En la reunión se pusieron en común los avances realizados por cada uno de los miembros en el marco del sprint 0. La reunión consistió en:
 
 * Puesta en común de las historias de usuario y tareas creadas por cada integrante. Se descartaron aquellas que no eran pertinentes. 
 * Puesta en común y revisión de las modificaciones realizadas en el documento IEEE830. 
