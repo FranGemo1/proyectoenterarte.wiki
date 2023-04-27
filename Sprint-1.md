@@ -1,8 +1,5 @@
 # 26/04/2023
 
-### Realizamos la primer reunión del sprint con todos los integrantes del grupo. 
-
-
 # Duración: 24/04/2023 -  05/05/2023
 
 ## Sprint Planning Meeting 26/04/2023 20:30-21:30 
