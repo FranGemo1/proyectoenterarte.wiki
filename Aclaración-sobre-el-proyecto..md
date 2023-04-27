@@ -1,8 +1,8 @@
-## Repositorio anterior:https://github.com/matiasp23/proyecto-fullstack-ispc-2022  
+### Repositorio anterior:https://github.com/matiasp23/proyecto-fullstack-ispc-2022  
 
-### Se decide crear un nuevo repositorio ya que otra persona toma el rol de Scrum Master y se re-agrupa con nuevos integrantes.
+#### Se decide crear un nuevo repositorio ya que otra persona toma el rol de Scrum Master y se re-agrupa con nuevos integrantes.
 
-### Comisión al que pertenece cada integrante:
+#### Comisión al que pertenece cada integrante:
 
 * Francisco Germolotto = Comisión 2  
 * Tayhana Villarreal = Comisión 2  
