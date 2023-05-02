@@ -7,7 +7,7 @@
 En la reunión se procedió a dividir las tareas a realizar dentro del sprint 1 entre los integrantes del equipo y se define un nuevo integrante para el rol de Scrum.  
 Se leen las consignas y requerimientos del sprint 1 del proyecto integrador aclarando punto por punto y aportando ideas. En la misma asignamos equitativamente las tareas a realizar en el nuevo proyecto e-commerce, comentamos sobre las nuevas tecnologías a implementar en el mismo, la organización y prioridades a tener en cuenta para llevarlo a cabo en el tiempo estipulado.
 
-## Weekly Scrum 04/05/2023 20-21hs 
+## Weekly Scrum 01/05/2023 20-21hs 
 
 En la reunión se pusieron en común los avances realizados por cada uno de los miembros en el marco del sprint 1. La reunión consistió en:  
 Dividir en grupos según las tareas asignadas (FRONT y BACK). Cada grupo comunicó el estado de su tarea y al ser consecuente una de la otra, se agilizaron las dudas al respecto de la dinámica organizada en ambos grupos.  
