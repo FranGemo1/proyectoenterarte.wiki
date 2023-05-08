@@ -13,5 +13,8 @@ En la reunión se pusieron en común los avances realizados por cada uno de los 
 Dividir en grupos según las tareas asignadas (FRONT y BACK). Cada grupo comunicó el estado de su tarea y al ser consecuente una de la otra, se agilizaron las dudas al respecto de la dinámica organizada en ambos grupos.  
 Luego se habló de la gestión de las ramas (su unificación), para evitar posibles conflictos.
 
+## Weekly Scrum 07/05/2023 20-21hs 
 
-
+La reunión consistió en:  
+Definir un nuevo Scrum Master a votación.   
+Dadas las dos bajas redefinir/organizar el grupo de trabajo y gestión del proyecto para prepararse para el nuevo SPRINT.
