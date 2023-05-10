@@ -17,4 +17,4 @@ Luego se habló de la gestión de las ramas (su unificación), para evitar posib
 
 La reunión consistió en:  
 Definir un nuevo Scrum Master a votación.   
-Dadas las dos bajas redefinir/organizar el grupo de trabajo y gestión del proyecto para prepararse para el nuevo SPRINT.
+Dadas las dos bajas de los integrantes (Martín Sánchez y Fernando Rosales) se procede a redefinir/organizar el grupo de trabajo y gestión del proyecto para prepararse para el nuevo SPRINT.
