@@ -10,3 +10,9 @@ Se leen las consignas y requerimientos del sprint 2 del proyecto integrador acla
 En la reunión se pusieron en común los avances realizados por cada uno de los miembros en el marco del sprint 2. La reunión consistió en:  
 Cada grupo (Front y Back) comunicó el estado de su tarea y al ser consecuente una de la otra, se agilizaron las dudas al respecto de la dinámica organizada en cada integrante.  
 Nuevamente se habló de la gestión de las ramas para evitar posibles conflictos.
+
+## Weekly Scrum 21/05/2023 20-21hs 
+
+La reunión consistió en:  
+Definición de un nuevo Scrum Master.   
+Se procede organizar el grupo de trabajo y gestión del proyecto para prepararse para el nuevo SPRINT dados los conflictos presentados a último momento.
