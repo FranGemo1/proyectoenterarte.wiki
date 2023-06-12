@@ -4,3 +4,9 @@
 
 En la reunión se procedió a dividir las tareas a realizar dentro del sprint 4 entre los integrantes del equipo.  
 Se leen las consignas y requerimientos del sprint del proyecto integrador aclarando punto por punto y aportando ideas. En la misma asignamos equitativamente las tareas, tendiendo en cuenta que este sprint integra tanto el Front como el Back, se habló sobre la organización y prioridades a tener en cuenta para llevarlo a cabo en el tiempo estipulado.
+
+## Weekly Scrum 11/06/2023 20-21hs 
+
+En la reunión se pusieron en común los avances realizados por cada uno de los miembros en el marco del sprint 4. La reunión consistió en:  
+Cada integrante comunicó el estado de su tarea y al ser consecuente una de la otra, se agilizaron las dudas al respecto de la dinámica organizada en cada integrante.  
+Nuevamente se habló de la gestión de las ramas para evitar posibles conflictos y de la organización para realizar la demo.
