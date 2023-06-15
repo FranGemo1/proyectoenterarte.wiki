@@ -2,7 +2,8 @@
 
 ## Sprint Retrospective Meeting   
 
-El trabajo en equipo fue muy productivo a la hora de desarrollar la documentación preliminar. A pesar de las diferencias de tiempo y horarios, todos los miembros del grupo estuvieron muy involucrados.
+El trabajo en equipo fue muy productivo a la hora de desarrollar la documentación preliminar. A pesar de las diferencias de tiempo y horarios, todos los miembros del grupo estuvieron muy involucrados.  
+Consideramos que la falta de tiempo de todos por problemas personales puede convertirse en una dificultad en el próximo Sprint, por lo que concluimos que la división de tareas en un pequeño equipo y la colaboración entre todas las personas será la clave de la nueva etapa.
 
 ## Sprint Planning Meeting 23/05/2023 21:00-23:00  
 
