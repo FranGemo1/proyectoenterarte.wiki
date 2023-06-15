@@ -2,6 +2,10 @@
 
 # Duración: 24/04/2023 -  07/05/2023
 
+## Sprint Retrospective Meeting   
+
+El trabajo en equipo fue muy productivo a la hora de desarrollar la documentación preliminar. A pesar de las diferencias de tiempo y horarios, todos los miembros del grupo estuvieron muy involucrados.
+
 ## Sprint Planning Meeting 26/04/2023 20:30-21:30hs 
 
 En la reunión se procedió a dividir las tareas a realizar dentro del sprint 1 entre los integrantes del equipo y se define un nuevo integrante para el rol de Scrum.  
