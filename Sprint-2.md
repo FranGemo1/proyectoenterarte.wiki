@@ -1,5 +1,9 @@
 # Duración: 08/05/2023 - 19/05/2023 
 
+## Sprint Retrospective Meeting   
+
+El trabajo en equipo fue muy productivo a la hora de desarrollar la documentación preliminar. A pesar de las diferencias de tiempo y horarios, todos los miembros del grupo estuvieron muy involucrados.
+
 ## Sprint Planning Meeting 09/05/2023 20:00-21:00  
 
 En la reunión se procedió a dividir las tareas a realizar dentro del sprint 2 entre los integrantes del equipo.  
