@@ -15,3 +15,9 @@ En la reunión se pusieron en común los avances realizados por cada uno de los 
 Cada integrante comunicó el estado de su tarea y al ser consecuente una de la otra, se agilizaron las dudas al respecto de la dinámica organizada en cada integrante.  
 Dada la baja del integrante Francisco Gemolotto se procede a redefinir/organizar el grupo de trabajo y gestión del proyecto.
 Nuevamente se habló de la gestión de las ramas y de la organización para realizar la demo.
+
+## Weekly Scrum 17/06/2023 20-21hs 
+
+En la reunión se pusieron en común los avances realizados por cada uno de los miembros en el marco del sprint 4.   
+Cada integrante comunicó el estado de su tarea y al ser consecuente una de la otra, se agilizaron las dudas al respecto de la dinámica organizada en cada integrante.  
+Dadas las dudas sobre los tópicos a trabajar se decide acudir a un tutor particular para asesorar las mismas y se organiza el encuentro para el día 19/06 de modo que se pueda dar un cierre al sprint y luego grabar la demo correspondiente.
